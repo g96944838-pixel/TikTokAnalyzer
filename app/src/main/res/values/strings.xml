@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">TikTok Analyzer</string>
+    <string name="username1_hint">@username1</string>
+    <string name="username2_hint">@username2</string>
+</resources>
